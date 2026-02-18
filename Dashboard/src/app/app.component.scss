@@ -1,0 +1,28 @@
+:host {
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+}
+
+mat-sidenav-container {
+  flex: 1;
+  overflow: hidden;
+}
+
+.sidenav {
+  width: 250px;
+  background-color: #1f1f2e;
+  
+  @media (max-width: 768px) {
+    width: 200px;
+  }
+}
+
+.sidenav-content {
+  padding: 0;
+  background-color: #040418;
+  overflow-y: auto;
+}
+
+
+

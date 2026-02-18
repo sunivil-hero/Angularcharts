@@ -1,0 +1,98 @@
+mat-toolbar {
+  display: flex;
+  align-items: center;
+  height: 64px;
+  padding: 0 16px;
+
+  /* Spacer to push items apart */
+  .spacer {
+    flex: 1 1 auto;
+  }
+
+  /* Search bar styling */
+  .toolbar-search {
+    width: 300px;
+    margin: 0 16px;
+
+    input {
+      color: #fff;
+    }
+
+    mat-label {
+      color: rgba(255, 255, 255, 0.7);
+    }
+
+    mat-icon {
+      color: #fff;
+    }
+
+    .mat-form-field-outline {
+      border-color: rgba(255, 255, 255, 0.5);
+    }
+  }
+
+  /* Icon buttons styling */
+  button[mat-icon-button] {
+    border: none;
+    outline: none;
+    background: transparent;
+    color: white;  
+    cursor: pointer;
+
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    margin: 0 4px;
+    border-radius: 50%;
+    transition: background-color 0.2s ease, transform 0.15s ease, box-shadow 0.2s ease;
+
+    &:hover {
+      background-color: rgba(255, 255, 255, 0.2);
+      box-shadow: 0 2px 6px rgba(0, 0, 0, 0.15);
+    }
+
+    &:active {
+      transform: scale(0.95);
+    }
+
+    &:focus,
+    &:focus-visible {
+      outline: none;
+      box-shadow: none;
+    }
+  }
+
+  /* Profile section */
+  .profile-container {
+    display: flex;
+    align-items: center;
+    margin-left: 8px;
+
+    .username {
+      margin-left: 6px;
+      font-size: 14px;
+      font-weight: 500;
+      color: white;
+      cursor: default;
+    }
+  }
+}
+
+/* Toolbar elevation */
+mat-toolbar.mat-primary {
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.15);
+}
+
+/* Responsive behavior */
+@media (max-width: 768px) {
+  mat-toolbar {
+    .toolbar-search {
+      width: 180px;
+    }
+
+    .username {
+      display: none;
+    }
+  }
+}

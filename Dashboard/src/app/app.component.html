@@ -1,0 +1,10 @@
+<mat-sidenav-container class="main-container">
+  <mat-sidenav #sidenav mode="side" opened class="sidenav">
+    <app-sidenav></app-sidenav>
+  </mat-sidenav>
+  <mat-sidenav-content class="sidenav-content">
+    <!-- Your custom toolbar component -->
+    <app-toolbar [inputsidenav]="sidenav"></app-toolbar>
+    <router-outlet></router-outlet>
+  </mat-sidenav-content>
+</mat-sidenav-container>

@@ -1,0 +1,136 @@
+/* =========================
+   Variables
+   ========================= */
+$sidebar-width: 260px;
+$bg-dark: #1f2933;
+$bg-hover: #2d3748;
+$bg-active: #2563eb;
+$text-main: #ffffff;
+$text-muted: #cbd5e1;
+$danger: #ef4444;
+$radius: 10px;
+$transition: 0.25s ease;
+
+/* =========================
+   Sidebar Container
+   ========================= */
+.side-nav {
+  width: $sidebar-width;
+  height: 100vh;
+  background-color: $bg-dark;
+  display: flex;
+  flex-direction: column;
+  padding: 20px 16px;
+  box-shadow: 2px 0 12px rgba(0, 0, 0, 0.35);
+}
+
+/* =========================
+   App Name
+   ========================= */
+.app-name-container {
+  text-align: center;
+  margin-bottom: 24px;
+}
+
+.app-title {
+  font-size: 1.5rem;
+  font-weight: 600;
+  color: $text-main;
+  letter-spacing: 0.5px;
+}
+
+/* =========================
+   Profile Section
+   ========================= */
+.profile-section {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding-bottom: 20px;
+  margin-bottom: 24px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.profile-img {
+  width: 64px;
+  height: 64px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 2px solid rgba(255, 255, 255, 0.8);
+  margin-bottom: 10px;
+}
+
+.user-name {
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: $text-main;
+}
+
+/* =========================
+   Navigation
+   ========================= */
+.nav-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  flex: 1;
+  overflow-y: auto;
+}
+
+.nav-item {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 12px 14px;
+  margin-bottom: 6px;
+  border-radius: $radius;
+  color: $text-muted;
+  font-size: 0.95rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background-color $transition, color $transition;
+
+  i {
+    font-size: 1.1rem;
+    min-width: 20px;
+  }
+
+  &:hover {
+    background-color: $bg-hover;
+    color: $text-main;
+  }
+
+  &.active {
+    background-color: $bg-active;
+    color: $text-main;
+    font-weight: 600;
+
+    i {
+      color: $text-main;
+    }
+  }
+}
+
+/* =========================
+   Logout
+   ========================= */
+.nav-item.logout {
+  margin-top: auto;
+  color: $danger;
+
+  &:hover {
+    background-color: rgba(239, 68, 68, 0.15);
+    color: $danger;
+  }
+}
+
+/* =========================
+   Responsive
+   ========================= */
+@media (max-width: 768px) {
+  .side-nav {
+    width: 100%;
+    height: auto;
+    box-shadow: none;
+  }
+}

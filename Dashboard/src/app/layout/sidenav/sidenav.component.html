@@ -1,0 +1,76 @@
+<div class="side-nav">
+  <!-- App Name -->
+  <div class="app-name-container">
+    <h1 class="app-title">MyApp</h1>
+  </div>
+
+  <!-- Profile Section -->
+  <div class="profile-section">
+    <img src="assets/profile.jpg" alt="Profile Picture" class="profile-img" />
+    <h2 class="user-name">{{ user.name }}</h2>
+
+  </div>
+
+  <!-- Navigation -->
+  <ul class="nav-list">
+    <li
+      class="nav-item"
+      routerLink="/dashboard"
+      routerLinkActive="active"
+      [routerLinkActiveOptions]="{ exact: true }"
+    >
+      <i class="fas fa-home"></i>
+      <span>Dashboard</span>
+    </li>
+
+    <li
+      class="nav-item"
+      routerLink="/server"
+      routerLinkActive="active"
+    >
+      <i class="fas fa-server"></i>
+      <span>Server</span>
+    </li>
+
+    <li
+      class="nav-item"
+      routerLink="/network"
+      routerLinkActive="active"
+    >
+      <i class="fas fa-network-wired"></i>
+      <span>Network</span>
+    </li>
+
+    <li
+      class="nav-item"
+      routerLink="/alerts"
+      routerLinkActive="active"
+    >
+      <i class="fas fa-bell"></i>
+      <span>Alerts</span>
+    </li>
+
+    <li
+      class="nav-item"
+      routerLink="/logs"
+      routerLinkActive="active"
+    >
+      <i class="fas fa-file"></i>
+      <span>Logs</span>
+    </li>
+
+    <li
+      class="nav-item"
+      routerLink="/settings"
+      routerLinkActive="active"
+    >
+      <i class="fas fa-cog"></i>
+      <span>Settings</span>
+    </li>
+
+    <li class="nav-item logout">
+      <i class="fas fa-sign-out-alt"></i>
+      <span>Logout</span>
+    </li>
+  </ul>
+</div>
